@@ -1,0 +1,6 @@
+# Environment Variables
+# Copy this file to .env and fill in your actual values.
+# DO NOT commit .env to Git — add it to .gitignore.
+
+GROQ_API_KEY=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
+PORT=5000
